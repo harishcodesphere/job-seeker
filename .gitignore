@@ -1,0 +1,22 @@
+# Dependencies
+node_modules
+*/node_modules
+
+# Build
+dist
+*/dist
+build
+*/build
+
+# Environment
+.env
+.env.local
+.DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# AI Assets
+uploaded_media_*
